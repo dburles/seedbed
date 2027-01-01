@@ -25,6 +25,10 @@ Download https://raw.githubusercontent.com/dburles/seedbed/main/SEEDBED.md, read
 - [SEEDBED.md](SEEDBED.md): what makes a seed work, how to write one and how to hone it.
 - [CLAUDE.md](CLAUDE.md): how to change Seedbed itself.
 
+## Grown from it
+
+- [On Location](https://github.com/dburles/on-location): opens almost any screen of your app, in any situation, from its own address.
+
 ## Licence
 
 [MIT No Attribution](LICENSE). Use it however you like, with no need to credit it.
