@@ -6,6 +6,8 @@ Share software as code, and every project has to fit around it. Share it as a **
 
 Writing a good one is harder than it looks. Say too little, and the results have nothing in common. Say too much, and they only suit one kind of project. Seedbed covers what to fix and what to leave open, gives you an outline to start from, and shows how to improve a seed by giving it to fresh agents and seeing what grows.
 
+**Seedbed is still being tested, and it's evolving.** Expect it to change as more seeds are written with it and more is learned from them.
+
 ## Use it
 
 Ask your agent to start a new one:

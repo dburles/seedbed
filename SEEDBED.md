@@ -124,7 +124,18 @@ You are an agent working <where>. This describes **<name>**: <what it is, in a s
 
 ## Update
 
-<How to bring in what's new without rebuilding. What changed in each version.>
+<For a project that has it already. Never rebuild, and leave the project's own choices alone.>
+
+1. <Find which version the result came from. If that isn't known, or it's before 1.0.0, compare it with the rules and checks instead.>
+2. <Read every change since then.>
+3. <Run the checks before touching anything, and note what already fails.>
+4. <Judge each change against this project: it applies, it's already done, it doesn't apply, or it goes against a choice made here. For the last, ask.>
+5. <Propose, and wait.>
+6. <Make the changes, run the checks again, and record the new version.>
+
+### Changes
+
+<Newest first. For each: what changed, why, what to do and how to check it.>
 ````
 
 ### Give it somewhere to live
@@ -133,7 +144,28 @@ Keep the seed's repository to what it needs: the seed, a README for people, a li
 
 - **The README** is for deciding whether to use it. Say why it matters before how it works, and claim only what has been seen to work. Give the exact words to say to an agent.
 - **The licence** has to suit being copied in pieces into other people's projects.
-- **The version** follows [semantic versioning](https://semver.org), judged by what has to be done to a result that exists. The first number goes up when something fixed changes in a way that breaks it, the second when there's something to do, and the third when there's nothing to do, such as clearer wording. It stays below 1.0.0 until the person says it's ready, and until then the seed can change without a new version.
+- **The version** is written in one place, at the top of the seed. See [when it changes](#when-it-changes).
+
+### When it changes
+
+A result has no link back to its seed, so a change reaches it only if the seed says what changed and the result knows which version it has.
+
+**Versions** follow [semantic versioning](https://semver.org), judged by what has to be done to a result that exists:
+
+| Raise | When |
+| --- | --- |
+| First number | Something fixed changes in a way that breaks what's there |
+| Second | There's something to do |
+| Third | There's nothing to do, such as clearer wording |
+
+**Before 1.0.0**, the seed can change without a new version or an entry. To update a result from then, an agent compares it with the seed's current rules and checks. The person says when it's ready for 1.0.0.
+
+**From 1.0.0**, every published change has a new version and an entry in the seed's list of changes:
+
+- **Each entry says** what changed, what goes wrong without it, what to do in a result that has the older version, and how to check it. It describes behaviour, as the result's code may look like nothing you've seen.
+- **The entry goes in with the change.** One that isn't listed never reaches anyone.
+- **Published entries stay as they are.** Correct one with a newer one.
+- **Each version can be found again**, such as by a tag, so that an agent can compare two of them if the list missed something.
 
 ## 4. Hone it
 
