@@ -25,33 +25,36 @@ That only works if the seed is exact about the right things and silent about the
 3. **Fix only what someone relies on being the same everywhere**: how people and agents use the result, what it reports, what it's called, and how it looks if that matters. Be exact about these, down to the names.
 4. **Never collect notes for particular tools, frameworks or platforms.** The list would never be finished, and it pulls every result towards the same build. Write what's true of any project, or leave it out.
 5. **Don't ship code to copy.** Given finished code, agents adapt it instead of thinking about the project. A short sample of something fixed is fine, such as the format of a file that people will write.
-6. **The result adapts to the project, never the other way round.**
+6. **Save the time that every build would waste.** Name the problems that are slow to work out and that most projects will meet, and say where to look. Leave the rest to the agent.
+7. **The result adapts to the project, never the other way round.**
 
 ### Judgement
 
-7. **The agent decides whether it fits**, by answering questions about the project, not by looking it up in a table. "No" is a good result: say why, and change nothing.
-8. **It proposes before it builds**, briefly, and waits.
-9. **It knows when to ask.** It works out how to build by itself. It asks when the answer isn't in the project, when the choice belongs to the person, or when it's stuck. Left unsaid, agents tend to guess or work around a problem quietly.
+8. **The agent decides whether it fits**, by answering questions about the project, not by looking it up in a table. "No" is a good result: say why, and change nothing.
+9. **It proposes before it builds**, briefly, and waits.
+10. **It knows when to ask.** It works out how to build by itself. It asks when the answer isn't in the project, when the choice belongs to the person, or when it's stuck. Left unsaid, agents tend to guess or work around a problem quietly.
 
 ### Trust
 
-10. **Checks carry the weight.** The less a seed says about how, the more it has to say about how to tell. Each check says what to do and what should happen.
-11. **Break it on purpose.** List the faults that the result has to catch, and have the agent cause each one. Ticking off what works misses what only looks as if it works.
-12. **Seeming to work is worse than failing.** Find where the result could say that all is well when it isn't, and be strictest there. Say plainly that an agent must never pass a check by weakening it.
-13. **Say what it can't do**, so that nobody trusts it too far.
+11. **Checks carry the weight.** The less a seed says about how, the more it has to say about how to tell. Each check says what to do and what should happen.
+12. **Break it on purpose.** List the faults that the result has to catch, and have the agent cause each one. Ticking off what works misses what only looks as if it works.
+13. **Check the build, not the idea.** Trials show whether the idea works. Each build only has to show that it was built correctly, so keep its checks few, and let several share a run. If one fails, test that part properly.
+14. **Whoever built it is never its only judge**, where telling whether it's right takes judgement. They see what they meant to do. Have an agent that starts fresh look at what's there.
+15. **Seeming to work is worse than failing.** Find where the result could say that all is well when it isn't, and be strictest there. Say plainly that an agent must never pass a check by weakening it.
+16. **Say what it can't do**, so that nobody trusts it too far.
 
 ### Life after it's built
 
-14. **The result explains itself.** It leaves a short guide in the project, and a few lines wherever agents look first, or no later agent will know that it's there. The guide says what to change when, as well as how to use it.
-15. **It can be updated without being rebuilt.** The result records which version it came from and where it chose to differ. The seed lists what has changed since, as behaviour and not code.
+17. **The result explains itself.** It leaves a short guide in the project, and a few lines wherever agents look first, or no later agent will know that it's there. The guide says what to change when, as well as how to use it.
+18. **It can be updated without being rebuilt.** The result records which version it came from and where it chose to differ. The seed lists what has changed since, as behaviour and not code.
 
 ### Writing
 
-16. **One file that makes sense by itself.** Agents skip links and summarise long pages, so tell them to read all of it, and give them nothing else to find.
-17. **Plain words, used the same way throughout.** Define the few that matter, near the top.
-18. **One small example early on**, of the thing at the heart of it.
-19. **Nothing about how it was written.** Lessons go in as rules, without the story of how they were learned.
-20. **Every line earns its place.** Each one is read on every build, by every agent, whether or not it applies.
+19. **One file that makes sense by itself.** Agents skip links and summarise long pages, so tell them to read all of it, and give them nothing else to find.
+20. **Plain words, used the same way throughout.** Define the few that matter, near the top.
+21. **One small example early on**, of the thing at the heart of it.
+22. **Nothing about how it was written.** Lessons go in as rules, without the story of how they were learned.
+23. **Every line earns its place.** Each one is read on every build, by every agent, whether or not it applies.
 
 ## 3. Write one
 
@@ -175,7 +178,7 @@ A seed can't be judged by reading it. Give it to an agent and see what grows.
 
 - **The agent is fresh.** It gets a clean project and the seed, with no trace of earlier results in either, and it's told not to look for any.
 - **The project is new to the seed.** The same one twice mostly tests your last fix. Vary what it's built with, how it's arranged and how big it is. Now and then, use one that it should turn down.
-- **The agent keeps notes as it goes**: what was unclear, missing, wrong or not needed, what it had to guess, what it was tempted to skip, and what helped.
+- **The agent keeps notes as it goes**: what was unclear, missing, wrong or not needed, what it had to guess, what it was tempted to skip, and what helped. It also notes what took a long time, and what would have saved it.
 - **The person can watch**, and agrees to the project before it starts.
 
 ### Check the result yourself
@@ -195,6 +198,7 @@ For each thing that went wrong, ask what would have been true in any project:
 | The result was wrong, and nothing noticed | Add a check. This matters most |
 | The agent misunderstood what was wanted | Say more clearly what must be true, or why |
 | The agent solved it by itself | Usually nothing. If others could miss it, name the problem and not the fix |
+| It took a long time | Find out what the time went on. If every build would lose it too, name the problem, or cut the work that caused it |
 | It only matters with one tool or platform | Find the general version, or leave it out |
 | The agent never needed a part | Ask whether any project would. If not, cut it |
 | The agent asked too much, or too little | Adjust when to ask |
