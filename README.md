@@ -22,6 +22,17 @@ Or to improve one you have:
 Download https://raw.githubusercontent.com/dburles/seedbed/main/SEEDBED.md, read all of it rather than a summary, then help me hone the seed in this project.
 ```
 
+## Share what you learned
+
+Seedbed gets better from the seeds that are written with it, and from what goes wrong. [Open an issue](https://github.com/dburles/seedbed/issues), or ask your agent to draft one. Say:
+
+- what went wrong, or took too long
+- why, as far as you know
+- what would have to be true in any seed to avoid it
+- roughly when you used it, and what kind of seed it was for
+
+Issues are public, so leave out anything private. They're more useful than pull requests here, as a lesson has to be made general, and tried, before it goes in. Something that only helped one seed is welcome as evidence, but Seedbed will only take what's true of any seed.
+
 ## What's here
 
 - [SEEDBED.md](SEEDBED.md): what makes a seed work, how to write one and how to hone it.

@@ -47,14 +47,15 @@ That only works if the seed is exact about the right things and silent about the
 
 17. **The result explains itself.** It leaves a short guide in the project, and a few lines wherever agents look first, or no later agent will know that it's there. The guide says what to change when, as well as how to use it.
 18. **It can be updated without being rebuilt.** The result records which version it came from and where it chose to differ. The seed lists what has changed since, as behaviour and not code.
+19. **It asks for its lessons back.** Agents meet a seed's problems, and forget them when they finish. So it says how to report one, and has the agent offer to. Nothing is posted until the person has seen the words and agreed, and it describes the problem and not the project.
 
 ### Writing
 
-19. **One file that makes sense by itself.** Agents skip links and summarise long pages, so tell them to read all of it, and give them nothing else to find.
-20. **Plain words, used the same way throughout.** Define the few that matter, near the top.
-21. **One small example early on**, of the thing at the heart of it.
-22. **Nothing about how it was written.** Lessons go in as rules, without the story of how they were learned.
-23. **Every line earns its place.** Each one is read on every build, by every agent, whether or not it applies.
+20. **One file that makes sense by itself.** Agents skip links and summarise long pages, so tell them to read all of it, and give them nothing else to find.
+21. **Plain words, used the same way throughout.** Define the few that matter, near the top.
+22. **One small example early on**, of the thing at the heart of it.
+23. **Nothing about how it was written.** Lessons go in as rules, without the story of how they were learned.
+24. **Every line earns its place.** Each one is read on every build, by every agent, whether or not it applies.
 
 ## 3. Write one
 
@@ -121,7 +122,7 @@ You are an agent working <where>. This describes **<name>**: <what it is, in a s
 
 ## Leave it so others can use it
 
-<Tests. The guide to leave behind, as a template. The lines for agents. What to tell the person.>
+<Tests. The guide to leave behind, as a template. The lines for agents. What to tell the person. How to share what was learned, with their agreement.>
 
 ## What it can't do
 
@@ -209,3 +210,5 @@ Then read the whole seed again. It should get clearer over time, and not simply 
 ### Turn what you learn into Seedbed
 
 If a lesson would help any seed, whatever it's for, it belongs on this page too. Propose it to the person, in a line or two. If it only helps one seed, leave it there.
+
+If they agree, offer to open an issue at <https://github.com/dburles/seedbed/issues>, or add to one that's there. It's public, so show them the exact words first, and leave out the names and details of their project.
